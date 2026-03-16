@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppInscripcion.Views.ConfirmacionPage"
+                 BackgroundColor="#EDEDED">
+            
+   
+
+    <VerticalStackLayout Padding="20"
+                         VerticalOptions="Center"
+                         Spacing="20">
+
+        <Frame
+            BackgroundColor="White"
+            CornerRadius="20"
+            Padding="20"
+            BorderColor="Black">
+
+            <VerticalStackLayout Spacing="10">
+
+                <Label
+                    Text="✔ Pago exitoso"
+                    FontSize="22"
+                    HorizontalTextAlignment="Center"
+                    TextColor="Green"/>
+
+                <Label Text="Pago realizado correctamente"/>
+
+                <Label Text="Referencia: 1107742001"/>
+                <Label Text="Monto pagado: $1750"/>
+                <Label Text="Fecha: 06/03/2026"/>
+
+            </VerticalStackLayout>
+
+        </Frame>
+
+        <Button
+            Text="Finalizar"
+            BackgroundColor="#2C1DB3"
+            TextColor="White"
+            CornerRadius="25"
+            HeightRequest="50"
+            WidthRequest="200"
+            HorizontalOptions="Center"
+            Clicked="OnFinalizarClicked"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>

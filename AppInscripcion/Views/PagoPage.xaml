@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppInscripcion.Views.PagoPage"
+             BackgroundColor="#EDEDED">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <Label
+            Text="Favor verificar que los datos del alumno sean correctos"
+            HorizontalTextAlignment="Center"/>
+
+        <Frame
+            BackgroundColor="White"
+            CornerRadius="20"
+            Padding="20"
+            BorderColor="Black">
+
+            <VerticalStackLayout Spacing="10">
+
+                <Entry 
+                     x:Name="txtNumeroTarjeta"
+                    Placeholder="Número de tarjeta"/>
+
+                <Entry  x:Name="txtNombreTitular"
+                    Placeholder="Nombre del titular"/>
+
+                <HorizontalStackLayout Spacing="10">
+
+                    <Entry   x:Name="txtFecha"
+                        Placeholder="Fecha expiración"
+                           HorizontalOptions="FillAndExpand"/>
+
+                    <Entry  x:Name="txtCVV"
+                        Placeholder="CVV"
+                           HorizontalOptions="FillAndExpand"/>
+
+                </HorizontalStackLayout>
+
+            </VerticalStackLayout>
+
+        </Frame>
+
+        <Button
+            Text="Pagar"
+            BackgroundColor="#2C1DB3"
+            TextColor="White"
+            CornerRadius="25"
+            HeightRequest="50"
+            WidthRequest="200"
+            HorizontalOptions="Center"
+            Clicked="OnPagarClicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>

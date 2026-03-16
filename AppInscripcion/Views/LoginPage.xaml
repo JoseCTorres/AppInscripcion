@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppInscripcion.Views.LoginPage"
+            
+    BackgroundColor="Black">
+
+    <Grid Padding="30">
+        <VerticalStackLayout Spacing="25"
+                             VerticalOptions="Center">
+
+            <Label
+                Text="Pagos de Inscripción&#10;Instituto Tecnológico Nacional&#10;Campus Monclova"
+                TextColor="White"
+                FontSize="22"
+                HorizontalTextAlignment="Center"
+                Margin="0,0,0,20"/>
+
+            <Border StrokeShape="RoundRectangle 20"
+                    StrokeThickness="0"
+                    BackgroundColor="White"
+                    Padding="15,0">
+                <Entry
+    x:Name="txtMatricula"
+    Placeholder="Matricula"
+    BackgroundColor="White"/>   
+            </Border>
+
+            <Border StrokeShape="RoundRectangle 20"
+                    StrokeThickness="0"
+                    BackgroundColor="White"
+                    Padding="15,0">
+                <Entry
+                    Placeholder="Contraseña"
+                    PlaceholderColor="Gray"
+                    IsPassword="True"
+                    TextColor="Black"
+                    BackgroundColor="Transparent"
+                    HeightRequest="50"/>
+            </Border>
+
+            <Button
+                Text="Entrar"
+                BackgroundColor="#2C1DB3"
+                TextColor="White"
+                CornerRadius="25"
+                HeightRequest="50"
+                FontAttributes="Bold"
+                Clicked="OnEntrarClicked"/>
+
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>

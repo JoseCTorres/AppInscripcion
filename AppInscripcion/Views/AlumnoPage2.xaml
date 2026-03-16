@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppInscripcion.Views.AlumnoPage2"
+               BackgroundColor="#EDEDED">
+            
+
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <Label
+            Text="Favor verificar que los datos del alumno sean correctos"
+            FontSize="20"
+            HorizontalTextAlignment="Center"/>
+
+        <Border
+           BackgroundColor="White"
+    Padding="20"
+    Stroke="Black"
+    StrokeThickness="1"
+    StrokeShape="RoundRectangle 20">
+
+            <VerticalStackLayout Spacing="8">
+
+                <Label Text="INFORMACIÓN DEL ALUMNO"
+                       HorizontalTextAlignment="Center"
+                       TextColor="Purple"/>
+
+                <Label x:Name="lblNombre"/>
+                <Label x:Name="lblCarrera"/>
+                <Label x:Name="lblSemestre"/>
+                <Label x:Name="lblTipoIngreso"/>
+
+                <Label x:Name="lblBeca"/>
+                <Label x:Name="lblAdeudo"/>
+                <Label x:Name="lblMaterias"/>
+
+
+            </VerticalStackLayout>
+
+        </Border>
+
+        <Button
+             x:Name="btnGenerarRecibo"
+            Text="Generar recibo"
+            BackgroundColor="#2C1DB3"
+            TextColor="White"
+            CornerRadius="25"
+            HeightRequest="50"
+            WidthRequest="200"
+            HorizontalOptions="Center"
+             Clicked="OnGenerarReciboClicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>
